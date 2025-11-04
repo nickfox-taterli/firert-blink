@@ -1,0 +1,434 @@
+[
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/Core/Source/system_MIMXRT1052.c.obj -c /home/taterli/code-imx/hello_world/Core/Source/system_MIMXRT1052.c",
+  "file": "/home/taterli/code-imx/hello_world/Core/Source/system_MIMXRT1052.c",
+  "output": "CMakeFiles/app.elf.dir/Core/Source/system_MIMXRT1052.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/Core/Source/startup_MIMXRT1052.s.obj -c /home/taterli/code-imx/hello_world/Core/Source/startup_MIMXRT1052.s",
+  "file": "/home/taterli/code-imx/hello_world/Core/Source/startup_MIMXRT1052.s",
+  "output": "CMakeFiles/app.elf.dir/Core/Source/startup_MIMXRT1052.s.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/Core/Source/syscalls.c.obj -c /home/taterli/code-imx/hello_world/Core/Source/syscalls.c",
+  "file": "/home/taterli/code-imx/hello_world/Core/Source/syscalls.c",
+  "output": "CMakeFiles/app.elf.dir/Core/Source/syscalls.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/Core/Source/main.c.obj -c /home/taterli/code-imx/hello_world/Core/Source/main.c",
+  "file": "/home/taterli/code-imx/hello_world/Core/Source/main.c",
+  "output": "CMakeFiles/app.elf.dir/Core/Source/main.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/Core/Source/fsl_flexspi_nor_boot.c.obj -c /home/taterli/code-imx/hello_world/Core/Source/fsl_flexspi_nor_boot.c",
+  "file": "/home/taterli/code-imx/hello_world/Core/Source/fsl_flexspi_nor_boot.c",
+  "output": "CMakeFiles/app.elf.dir/Core/Source/fsl_flexspi_nor_boot.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/Core/Source/board_init.c.obj -c /home/taterli/code-imx/hello_world/Core/Source/board_init.c",
+  "file": "/home/taterli/code-imx/hello_world/Core/Source/board_init.c",
+  "output": "CMakeFiles/app.elf.dir/Core/Source/board_init.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_adc_etc.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_adc_etc.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_adc_etc.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_adc_etc.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_adc.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_adc.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_adc.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_adc.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_aipstz.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_aipstz.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_aipstz.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_aipstz.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_aoi.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_aoi.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_aoi.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_aoi.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_bee.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_bee.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_bee.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_bee.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_cache.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_cache.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_cache.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_cache.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_clock.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_clock.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_clock.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_clock.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_cmp.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_cmp.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_cmp.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_cmp.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_common_arm.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_common_arm.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_common_arm.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_common_arm.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_common.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_common.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_common.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_common.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_csi.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_csi.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_csi.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_csi.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_dcdc.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_dcdc.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_dcdc.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_dcdc.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_dcp.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_dcp.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_dcp.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_dcp.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_dmamux.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_dmamux.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_dmamux.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_dmamux.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_edma.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_edma.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_edma.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_edma.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_elcdif.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_elcdif.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_elcdif.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_elcdif.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_enc.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_enc.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_enc.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_enc.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_enet.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_enet.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_enet.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_enet.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_ewm.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_ewm.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_ewm.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_ewm.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_flexcan_edma.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_flexcan_edma.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_flexcan_edma.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_flexcan_edma.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_flexcan.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_flexcan.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_flexcan.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_flexcan.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_flexio_i2c_master.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_flexio_i2c_master.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_flexio_i2c_master.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_flexio_i2c_master.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_flexio_i2s_edma.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_flexio_i2s_edma.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_flexio_i2s_edma.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_flexio_i2s_edma.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_flexio_i2s.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_flexio_i2s.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_flexio_i2s.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_flexio_i2s.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_flexio_spi_edma.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_flexio_spi_edma.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_flexio_spi_edma.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_flexio_spi_edma.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_flexio_spi.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_flexio_spi.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_flexio_spi.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_flexio_spi.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_flexio_uart_edma.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_flexio_uart_edma.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_flexio_uart_edma.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_flexio_uart_edma.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_flexio_uart.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_flexio_uart.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_flexio_uart.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_flexio_uart.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_flexio.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_flexio.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_flexio.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_flexio.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_flexram_allocate.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_flexram_allocate.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_flexram_allocate.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_flexram_allocate.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_flexram.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_flexram.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_flexram.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_flexram.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_flexspi_edma.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_flexspi_edma.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_flexspi_edma.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_flexspi_edma.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_flexspi.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_flexspi.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_flexspi.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_flexspi.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_gpc.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_gpc.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_gpc.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_gpc.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_gpio.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_gpio.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_gpio.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_gpio.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_gpt.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_gpt.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_gpt.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_gpt.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_kpp.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_kpp.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_kpp.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_kpp.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_lpi2c_edma.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_lpi2c_edma.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_lpi2c_edma.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_lpi2c_edma.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_lpi2c.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_lpi2c.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_lpi2c.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_lpi2c.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_lpspi_edma.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_lpspi_edma.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_lpspi_edma.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_lpspi_edma.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_lpspi.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_lpspi.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_lpspi.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_lpspi.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_lpuart_edma.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_lpuart_edma.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_lpuart_edma.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_lpuart_edma.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_lpuart.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_lpuart.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_lpuart.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_lpuart.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_ocotp.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_ocotp.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_ocotp.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_ocotp.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_pit.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_pit.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_pit.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_pit.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_pmu.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_pmu.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_pmu.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_pmu.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_pwm.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_pwm.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_pwm.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_pwm.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_pxp.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_pxp.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_pxp.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_pxp.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_qtmr.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_qtmr.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_qtmr.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_qtmr.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_romapi.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_romapi.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_romapi.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_romapi.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_rtwdog.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_rtwdog.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_rtwdog.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_rtwdog.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_sai_edma.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_sai_edma.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_sai_edma.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_sai_edma.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_sai.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_sai.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_sai.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_sai.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_semc.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_semc.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_semc.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_semc.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_snvs_hp.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_snvs_hp.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_snvs_hp.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_snvs_hp.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_snvs_lp.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_snvs_lp.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_snvs_lp.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_snvs_lp.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_spdif_edma.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_spdif_edma.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_spdif_edma.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_spdif_edma.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_spdif.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_spdif.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_spdif.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_spdif.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_src.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_src.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_src.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_src.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_tempmon.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_tempmon.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_tempmon.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_tempmon.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_trng.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_trng.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_trng.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_trng.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_tsc.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_tsc.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_tsc.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_tsc.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_usdhc.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_usdhc.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_usdhc.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_usdhc.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_wdog.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_wdog.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_wdog.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_wdog.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_xbara.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_xbara.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_xbara.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_xbara.c.obj"
+},
+{
+  "directory": "/home/taterli/code-imx/hello_world/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DCPU_MIMXRT1052CVL5B -I/home/taterli/code-imx/hello_world/Core/Include -I/home/taterli/code-imx/hello_world/Core/Include/CMSIS -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052 -I/home/taterli/code-imx/hello_world/devices/MIMXRT1052/periph -I/home/taterli/code-imx/hello_world/drivers/Include -mcpu=cortex-m7 -mthumb -mfloat-abi=soft -ffreestanding -std=c99 -Og -g -ffunction-sections -fdata-sections -fsigned-char -fmessage-length=0 -Wall -Wextra -Wconversion -Wpointer-arith -Wshadow -Wlogical-op -Waggregate-return -Wfloat-equal -Wmissing-declarations -Wunused -Wuninitialized -Wno-format-truncation -Wno-stringop-overflow -Wno-missing-declarations -Wno-conversion -Wno-unused-parameter -Wno-unused-variable -Wno-implicit-function-declaration -o CMakeFiles/app.elf.dir/drivers/Source/fsl_xbarb.c.obj -c /home/taterli/code-imx/hello_world/drivers/Source/fsl_xbarb.c",
+  "file": "/home/taterli/code-imx/hello_world/drivers/Source/fsl_xbarb.c",
+  "output": "CMakeFiles/app.elf.dir/drivers/Source/fsl_xbarb.c.obj"
+}
+]

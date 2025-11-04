@@ -1,0 +1,38 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Attach OpenOCD (reset-run-wait-halt-pc)",
+      "type": "cortex-debug",
+      "request": "attach",
+      "servertype": "external",
+      "gdbPath": "/usr/bin/gdb-multiarch",
+      "gdbTarget": "localhost:3333",
+      "executable": "${workspaceFolder}/build/app.elf",
+      "cwd": "${workspaceFolder}",
+      "runToMain": false,
+      "breakAfterReset": false,
+      // 完全接管附加时的动作
+      "overrideAttachCommands": [
+        "monitor sleep 1000",            // == sleep 1000
+        "monitor reset halt",            // == reset halt
+        "monitor resume",                // == resume
+        "monitor sleep 1000",            // == sleep 1000
+        "monitor halt",                  // == halt
+        "p/x $pc"                        // 打印 PC（也可用: info reg pc）
+      ],
+      "postAttachCommands": [
+        "set mem inaccessible-by-default off",
+        "set arm force-mode thumb",
+        "set pagination off",
+        "set confirm off",
+        "set breakpoint always-inserted on",
+        "monitor gdb_breakpoint_override hard",
+        "monitor cortex_m vector_catch none",
+        "si"
+      ],
+
+      "showDevDebugOutput": "raw"
+    }
+  ]
+}

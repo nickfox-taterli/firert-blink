@@ -1,0 +1,33 @@
+CompileFlags:
+  Add: [
+    -target,
+    arm-none-eabi,
+    -mcpu=cortex-m7,
+    -mthumb,
+    -mfloat-abi=soft,
+    -DCPU_MIMXRT1052CVL5B,
+    -isystem,
+    /usr/lib/gcc/arm-none-eabi/13.2.1/include,
+    -isystem,
+    /usr/lib/gcc/arm-none-eabi/13.2.1/include-fixed,
+    -isystem,
+    /usr/lib/arm-none-eabi/include,
+  ]
+  Remove: [-W*]
+
+Diagnostics:
+  ClangTidy:
+    Add: [modernize-*, readability-*, performance-*]
+    Remove: [modernize-use-trailing-return-type, readability-magic-numbers]
+  Suppress: [readability-magic-numbers]
+
+Index:
+  Background: Build
+
+Completion:
+  AllScopes: true
+
+InlayHints:
+  Enabled: true
+  ParameterNames: true
+  DeducedTypes: true
